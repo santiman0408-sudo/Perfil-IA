@@ -1,0 +1,62 @@
+{
+  "folders": [
+    { "name": "🇵🇪 Perfil-IA", "path": "." },
+    { "name": "⚙️ Backend", "path": "./backend" },
+    { "name": "🎨 Frontend", "path": "./frontend" }
+  ],
+  "settings": {
+    "editor.formatOnSave": true,
+    "editor.tabSize": 2,
+    "files.exclude": {
+      "**/node_modules": true,
+      "**/.git": true
+    },
+    "emmet.includeLanguages": { "javascript": "javascriptreact" },
+    "explorer.fileNesting.enabled": true,
+    "explorer.fileNesting.patterns": {
+      "*.jsx": "${capture}.css, ${capture}.test.jsx",
+      "package.json": "package-lock.json, .env*, .gitignore"
+    }
+  },
+  "extensions": {
+    "recommendations": [
+      "esbenp.prettier-vscode",
+      "dsznajder.es7-react-js-snippets",
+      "bradlc.vscode-tailwindcss",
+      "ms-vscode.vscode-node-azure-pack"
+    ]
+  },
+  "launch": {
+    "version": "0.2.0",
+    "configurations": [
+      {
+        "name": "🚀 Backend (Node.js)",
+        "type": "node",
+        "request": "launch",
+        "program": "${workspaceFolder}/backend/server.js",
+        "envFile": "${workspaceFolder}/backend/.env",
+        "console": "integratedTerminal",
+        "restart": true
+      }
+    ]
+  },
+  "tasks": {
+    "version": "2.0.0",
+    "tasks": [
+      {
+        "label": "🚀 Dev: Backend",
+        "type": "shell",
+        "command": "cd backend && npm run dev",
+        "group": "build",
+        "presentation": { "panel": "dedicated", "reveal": "always" }
+      },
+      {
+        "label": "🎨 Dev: Frontend",
+        "type": "shell",
+        "command": "cd frontend && npm run dev",
+        "group": "build",
+        "presentation": { "panel": "dedicated", "reveal": "always" }
+      }
+    ]
+  }
+}
