@@ -1,4 +1,4 @@
-# 🇵🇪 TALENTIA PERÚ — Plataforma de Reclutamiento con IA
+# 🇵🇪 Perfil-IA — Plataforma de Reclutamiento con IA
 
 Sistema full stack profesional para reclutamiento y selección de personal en empresas peruanas, potenciado con Inteligencia Artificial (Claude de Anthropic).
 
